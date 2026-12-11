@@ -1,0 +1,4 @@
+Route: Barstow, CA to Dallas, TX, 1320.9 miles
+Departure template: 2026-06-15T06:00:00-07:00 (day 15 of each month)
+Return trip: leaves 13 h after arrival
+Created: 2026-11-18T14:31:38
