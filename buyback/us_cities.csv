@@ -1,0 +1,220 @@
+name,state,latitude,longitude,population_thousands
+Seattle,WA,47.61,-122.33,737
+Tacoma,WA,47.25,-122.44,219
+Olympia,WA,47.04,-122.9,55
+Bellingham,WA,48.75,-122.48,91
+Spokane,WA,47.66,-117.43,229
+Yakima,WA,46.6,-120.51,96
+Kennewick,WA,46.21,-119.14,84
+Portland,OR,45.52,-122.68,652
+Salem,OR,44.94,-123.04,175
+Eugene,OR,44.05,-123.09,176
+Medford,OR,42.33,-122.88,85
+Bend,OR,44.06,-121.31,100
+Redding,CA,40.59,-122.39,93
+Sacramento,CA,38.58,-121.49,524
+San Francisco,CA,37.77,-122.42,874
+San Jose,CA,37.34,-121.89,1013
+Stockton,CA,37.96,-121.29,320
+Modesto,CA,37.64,-121.0,218
+Fresno,CA,36.74,-119.79,542
+Bakersfield,CA,35.37,-119.02,403
+Los Angeles,CA,34.05,-118.24,3898
+Riverside,CA,33.95,-117.4,314
+San Diego,CA,32.72,-117.16,1387
+Barstow,CA,34.9,-117.02,25
+Boise,ID,43.62,-116.2,235
+Coeur d'Alene,ID,47.68,-116.78,55
+Twin Falls,ID,42.56,-114.46,51
+Pocatello,ID,42.87,-112.45,56
+Idaho Falls,ID,43.49,-112.04,64
+Missoula,MT,46.87,-113.99,74
+Butte,MT,46.0,-112.53,35
+Helena,MT,46.59,-112.04,33
+Bozeman,MT,45.68,-111.04,53
+Great Falls,MT,47.5,-111.3,60
+Billings,MT,45.78,-108.5,118
+Casper,WY,42.85,-106.32,59
+Cheyenne,WY,41.14,-104.82,65
+Laramie,WY,41.31,-105.59,31
+Rock Springs,WY,41.59,-109.2,23
+Salt Lake City,UT,40.76,-111.89,200
+Ogden,UT,41.22,-111.97,87
+Provo,UT,40.23,-111.66,116
+St. George,UT,37.1,-113.58,95
+Reno,NV,39.53,-119.81,264
+Elko,NV,40.83,-115.76,20
+Las Vegas,NV,36.17,-115.14,641
+Denver,CO,39.74,-104.99,715
+Fort Collins,CO,40.59,-105.08,170
+Colorado Springs,CO,38.83,-104.82,478
+Pueblo,CO,38.25,-104.61,112
+Grand Junction,CO,39.06,-108.55,66
+Phoenix,AZ,33.45,-112.07,1609
+Tucson,AZ,32.22,-110.97,542
+Flagstaff,AZ,35.2,-111.65,77
+Kingman,AZ,35.19,-114.05,33
+Yuma,AZ,32.69,-114.63,98
+Albuquerque,NM,35.08,-106.65,564
+Santa Fe,NM,35.69,-105.94,88
+Las Cruces,NM,32.31,-106.78,111
+Gallup,NM,35.53,-108.74,22
+El Paso,TX,31.76,-106.49,678
+Fargo,ND,46.88,-96.79,125
+Grand Forks,ND,47.93,-97.03,59
+Bismarck,ND,46.81,-100.78,74
+Rapid City,SD,44.08,-103.23,74
+Sioux Falls,SD,43.55,-96.73,192
+Minneapolis,MN,44.98,-93.27,429
+St. Cloud,MN,45.56,-94.16,69
+Rochester,MN,44.02,-92.47,121
+Duluth,MN,46.79,-92.1,86
+Sioux City,IA,42.5,-96.4,85
+Des Moines,IA,41.59,-93.62,214
+Cedar Rapids,IA,41.98,-91.67,137
+Iowa City,IA,41.66,-91.53,75
+Davenport,IA,41.52,-90.58,101
+Madison,WI,43.07,-89.4,269
+Milwaukee,WI,43.04,-87.91,577
+Green Bay,WI,44.51,-88.01,107
+La Crosse,WI,43.8,-91.24,52
+Eau Claire,WI,44.81,-91.5,69
+Omaha,NE,41.26,-95.93,486
+Lincoln,NE,40.81,-96.7,291
+Grand Island,NE,40.93,-98.34,53
+Kearney,NE,40.7,-99.08,33
+North Platte,NE,41.12,-100.77,23
+Kansas City,MO,39.1,-94.58,509
+Topeka,KS,39.05,-95.68,126
+Salina,KS,38.84,-97.61,46
+Wichita,KS,37.69,-97.34,397
+Dodge City,KS,37.75,-100.02,28
+Springfield,MO,37.21,-93.29,169
+Joplin,MO,37.08,-94.51,51
+St. Louis,MO,38.63,-90.2,301
+Oklahoma City,OK,35.47,-97.52,681
+Tulsa,OK,36.15,-95.99,413
+Lawton,OK,34.6,-98.4,91
+Amarillo,TX,35.22,-101.83,200
+Lubbock,TX,33.58,-101.86,258
+Midland,TX,32.0,-102.08,132
+Odessa,TX,31.85,-102.37,114
+San Angelo,TX,31.46,-100.44,100
+Abilene,TX,32.45,-99.73,125
+Wichita Falls,TX,33.91,-98.49,104
+Dallas,TX,32.78,-96.8,1304
+Fort Worth,TX,32.75,-97.33,918
+Waco,TX,31.55,-97.15,139
+Tyler,TX,32.35,-95.3,106
+Austin,TX,30.27,-97.74,961
+San Antonio,TX,29.42,-98.49,1434
+Houston,TX,29.76,-95.37,2304
+Beaumont,TX,30.08,-94.13,115
+Corpus Christi,TX,27.8,-97.4,317
+Laredo,TX,27.51,-99.51,255
+McAllen,TX,26.2,-98.23,142
+Fort Smith,AR,35.39,-94.4,89
+Fayetteville,AR,36.06,-94.16,93
+Little Rock,AR,34.75,-92.29,202
+Jonesboro,AR,35.84,-90.7,78
+Memphis,TN,35.15,-90.05,633
+Jackson,TN,35.61,-88.81,68
+Nashville,TN,36.16,-86.78,689
+Knoxville,TN,35.96,-83.92,190
+Chattanooga,TN,35.05,-85.31,181
+Shreveport,LA,32.53,-93.75,187
+Monroe,LA,32.51,-92.12,47
+Alexandria,LA,31.31,-92.45,46
+Lafayette,LA,30.22,-92.02,121
+Lake Charles,LA,30.23,-93.22,84
+Baton Rouge,LA,30.45,-91.15,227
+New Orleans,LA,29.95,-90.07,383
+Jackson,MS,32.3,-90.18,153
+Tupelo,MS,34.26,-88.7,38
+Meridian,MS,32.36,-88.7,35
+Hattiesburg,MS,31.33,-89.29,48
+Gulfport,MS,30.37,-89.09,72
+Birmingham,AL,33.52,-86.8,200
+Tuscaloosa,AL,33.21,-87.57,99
+Huntsville,AL,34.73,-86.59,215
+Montgomery,AL,32.38,-86.3,200
+Mobile,AL,30.69,-88.04,187
+Dothan,AL,31.22,-85.39,71
+Atlanta,GA,33.75,-84.39,498
+Columbus,GA,32.46,-84.99,206
+Macon,GA,32.84,-83.63,157
+Augusta,GA,33.47,-81.97,202
+Savannah,GA,32.08,-81.09,147
+Valdosta,GA,30.83,-83.28,55
+Albany,GA,31.58,-84.16,69
+Jacksonville,FL,30.33,-81.66,949
+Tallahassee,FL,30.44,-84.28,196
+Pensacola,FL,30.42,-87.22,54
+Gainesville,FL,29.65,-82.32,141
+Ocala,FL,29.19,-82.14,63
+Orlando,FL,28.54,-81.38,307
+Tampa,FL,27.95,-82.46,384
+Miami,FL,25.76,-80.19,442
+Charleston,SC,32.78,-79.93,150
+Columbia,SC,34.0,-81.03,137
+Greenville,SC,34.85,-82.4,70
+Florence,SC,34.2,-79.76,40
+Charlotte,NC,35.23,-80.84,874
+Greensboro,NC,36.07,-79.79,299
+Raleigh,NC,35.78,-78.64,467
+Asheville,NC,35.6,-82.55,94
+Fayetteville,NC,35.05,-78.88,208
+Wilmington,NC,34.23,-77.94,116
+Rocky Mount,NC,35.94,-77.8,54
+Roanoke,VA,37.27,-79.94,100
+Richmond,VA,37.54,-77.44,226
+Norfolk,VA,36.85,-76.29,238
+Charleston,WV,38.35,-81.63,48
+Wheeling,WV,40.06,-80.72,27
+Washington,DC,38.91,-77.04,689
+Baltimore,MD,39.29,-76.61,585
+Wilmington,DE,39.74,-75.55,71
+Philadelphia,PA,39.95,-75.17,1604
+Harrisburg,PA,40.27,-76.88,50
+Allentown,PA,40.6,-75.47,125
+Scranton,PA,41.41,-75.66,76
+Pittsburgh,PA,40.44,-80.0,303
+Erie,PA,42.13,-80.09,95
+Newark,NJ,40.74,-74.17,311
+New York,NY,40.71,-74.01,8805
+Albany,NY,42.65,-73.76,100
+Syracuse,NY,43.05,-76.15,148
+Rochester,NY,43.16,-77.61,211
+Buffalo,NY,42.89,-78.88,278
+Binghamton,NY,42.1,-75.91,48
+Hartford,CT,41.76,-72.68,121
+New Haven,CT,41.31,-72.93,135
+Providence,RI,41.82,-71.41,190
+Boston,MA,42.36,-71.06,675
+Manchester,NH,42.99,-71.46,115
+Portland,ME,43.66,-70.26,68
+Burlington,VT,44.48,-73.21,45
+Louisville,KY,38.25,-85.76,633
+Lexington,KY,38.04,-84.5,322
+Bowling Green,KY,36.99,-86.44,72
+Paducah,KY,37.08,-88.6,27
+Evansville,IN,37.97,-87.57,117
+Indianapolis,IN,39.77,-86.16,887
+Fort Wayne,IN,41.08,-85.14,263
+South Bend,IN,41.68,-86.25,103
+Cincinnati,OH,39.1,-84.51,309
+Dayton,OH,39.76,-84.19,137
+Columbus,OH,39.96,-83.0,905
+Toledo,OH,41.65,-83.54,270
+Cleveland,OH,41.5,-81.69,372
+Akron,OH,41.08,-81.52,190
+Chicago,IL,41.88,-87.63,2746
+Rockford,IL,42.27,-89.09,148
+Peoria,IL,40.69,-89.59,113
+Champaign,IL,40.12,-88.24,88
+Springfield,IL,39.8,-89.65,114
+Detroit,MI,42.33,-83.05,639
+Ann Arbor,MI,42.28,-83.74,124
+Lansing,MI,42.73,-84.56,112
+Kalamazoo,MI,42.29,-85.59,73
+Grand Rapids,MI,42.96,-85.67,198
